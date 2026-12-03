@@ -1,124 +1,413 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Téléchargez gratuitement AETC, l'application de l'Association Espoir Technique.">
-<title>AETC - Association Espoir Technique</title>
+
+<!-- IDENTITE ET REFERENCEMENT GOOGLE -->
+<title>AETC Madagascar | Association Espoir Technique</title>
+
+<meta name="description" content="Découvrez AETC Madagascar, l'Association Espoir Technique : apprentissage, formation technique et professionnelle, outils pédagogiques et application Android gratuite.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Association Espoir Technique">
+<meta name="theme-color" content="#123b63">
+
+<link rel="canonical" href="https://aetc-creat.github.io/AETC-APPLICATION/">
+
+<!-- PARTAGE FACEBOOK, LINKEDIN ET RESEAUX SOCIAUX -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Association Espoir Technique">
+<meta property="og:title" content="AETC Madagascar - Association Espoir Technique">
+<meta property="og:description" content="Formés par le travail, transformés par la foi. Découvrez les activités et l'application de l'Association Espoir Technique.">
+<meta property="og:url" content="https://aetc-creat.github.io/AETC-APPLICATION/">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AETC Madagascar - Association Espoir Technique">
+<meta name="twitter:description" content="Découvrez l'Association Espoir Technique et son application Android gratuite.">
+
+<!-- DONNEES STRUCTUREES POUR GOOGLE -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Association Espoir Technique",
+  "alternateName": [
+    "AETC",
+    "Association Espoir Technique Madagascar"
+  ],
+  "url": "https://aetc-creat.github.io/AETC-APPLICATION/",
+  "description": "Association à but non lucratif engagée dans l'apprentissage et la formation technique et professionnelle.",
+  "email": "espoiraetc@gmail.com",
+  "slogan": "Formés par le travail, transformés par la foi"
+}
+</script>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #f3f6fa;
   color: #183047;
-  line-height: 1.6;
+  line-height: 1.7;
 }
+
 header {
-  background: #123b63;
+  background: linear-gradient(135deg, #123b63, #176b83);
   color: white;
-  padding: 55px 20px;
+  padding: 65px 20px;
   text-align: center;
 }
-header h1 { font-size: 36px; margin: 0; }
-header p { color: #dce9f5; }
+
+header h1 {
+  font-size: 48px;
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+header h2 {
+  color: white;
+  font-size: 25px;
+  margin: 5px 0;
+}
+
+header p {
+  color: #dce9f5;
+  font-size: 17px;
+}
+
 main {
-  max-width: 850px;
+  max-width: 950px;
   margin: 30px auto;
   padding: 20px;
 }
+
 .card {
   background: white;
-  padding: 28px;
+  padding: 30px;
   border-radius: 15px;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   box-shadow: 0 4px 15px #102d4810;
 }
-h2 { color: #123b63; }
+
+h2 {
+  color: #123b63;
+  margin-top: 0;
+}
+
+h3 {
+  color: #176b83;
+}
+
 .features {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
 }
+
 .feature {
   background: #edf4fa;
-  padding: 18px;
+  padding: 22px 15px;
   border-radius: 10px;
   font-weight: bold;
   text-align: center;
+  color: #123b63;
 }
+
 .download {
   display: block;
   background: #16834a;
   color: white;
   text-align: center;
-  padding: 17px;
+  padding: 18px;
   border-radius: 10px;
   text-decoration: none;
   font-size: 18px;
   font-weight: bold;
   margin-top: 20px;
+  transition: background 0.2s;
 }
-.download:hover { background: #106b3c; }
-small { color: #66788a; }
+
+.download:hover {
+  background: #106b3c;
+}
+
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-button {
+  display: block;
+  padding: 14px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  border-radius: 9px;
+  font-weight: bold;
+}
+
+.facebook {
+  background: #1877f2;
+}
+
+.linkedin {
+  background: #0a66c2;
+}
+
+.whatsapp {
+  background: #16834a;
+}
+
+.contact-link {
+  color: #176b83;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+small {
+  color: #66788a;
+}
+
 footer {
   text-align: center;
   background: #123b63;
   color: white;
-  padding: 25px 15px;
+  padding: 30px 15px;
+}
+
+footer small {
+  color: #dce9f5;
+}
+
+footer a {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 45px 15px;
+  }
+
+  header h1 {
+    font-size: 39px;
+  }
+
+  header h2 {
+    font-size: 21px;
+  }
+
+  main {
+    padding: 12px;
+    margin: 18px auto;
+  }
+
+  .card {
+    padding: 22px 18px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <h1>AETC</h1>
-  <h2 style="color:white">Association Espoir Technique</h2>
+  <h2>Association Espoir Technique</h2>
   <p>Formés par le travail, transformés par la foi</p>
 </header>
 
 <main>
+
+  <!-- PRESENTATION DE L'ASSOCIATION -->
   <section class="card">
     <h2>Bienvenue chez AETC</h2>
+
     <p>
-      Découvrez l'application de l'Association Espoir Technique,
-      conçue pour accompagner l'apprentissage et la formation
-      technique et professionnelle.
+      L'Association Espoir Technique (AETC) est une association
+      à but non lucratif engagée dans l'apprentissage et la
+      formation technique et professionnelle.
+    </p>
+
+    <p>
+      Notre ambition est de contribuer au développement des
+      compétences, d'encourager l'apprentissage pratique et
+      d'accompagner les jeunes vers de nouvelles perspectives
+      de formation et d'avenir.
+    </p>
+
+    <p>
+      À travers nos initiatives et nos outils pédagogiques,
+      nous souhaitons rendre les connaissances techniques
+      plus accessibles.
     </p>
   </section>
 
+  <!-- NOS OBJECTIFS -->
   <section class="card">
-    <h2>Nos fonctionnalités</h2>
+    <h2>Notre engagement</h2>
+
     <div class="features">
-      <div class="feature">AETC_SIMU</div>
-      <div class="feature">AETC_SOLVER</div>
-      <div class="feature">AETC_LEARNING</div>
+      <div class="feature">
+        Apprentissage technique
+      </div>
+
+      <div class="feature">
+        Formation professionnelle
+      </div>
+
+      <div class="feature">
+        Développement des compétences
+      </div>
     </div>
   </section>
 
+  <!-- APPLICATION AETC -->
   <section class="card">
-    <h2>Télécharger l'application</h2>
+    <h2>Découvrez l'application AETC</h2>
+
+    <p>
+      L'application AETC accompagne les utilisateurs dans
+      l'apprentissage, la simulation et la compréhension
+      de notions techniques et scientifiques.
+    </p>
+
+    <div class="features">
+
+      <div class="feature">
+        <h3>AETC_SIMU</h3>
+        <p>Simulation et apprentissage technique.</p>
+      </div>
+
+      <div class="feature">
+        <h3>AETC_SOLVER</h3>
+        <p>Outils d'aide à la résolution de problèmes.</p>
+      </div>
+
+      <div class="feature">
+        <h3>AETC_LEARNING</h3>
+        <p>Ressources pédagogiques et apprentissage.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TELECHARGEMENT -->
+  <section class="card">
+    <h2>Télécharger l'application AETC</h2>
+
     <p><strong>AETC V1.0.0</strong></p>
-    <p>Application Android – Téléchargement gratuit.</p>
+
+    <p>
+      Application Android – Téléchargement gratuit.
+    </p>
+
     <a class="download"
        href="https://github.com/aetc-creat/AETC-APPLICATION/releases/download/v1.0.0/AETCV1.0.0.apk">
        ↓ TÉLÉCHARGER AETC V1.0.0
     </a>
+
     <p><small>Fichier APK – 234 Mo</small></p>
+
     <p>
       <a href="https://github.com/aetc-creat/AETC-APPLICATION/releases">
         Consulter les versions disponibles
       </a>
     </p>
   </section>
+
+  <!-- RESEAUX SOCIAUX -->
+  <section class="card">
+    <h2>Retrouvez l'AETC sur les réseaux sociaux</h2>
+
+    <p>
+      Suivez nos actualités, découvrez nos initiatives
+      et restez en contact avec l'Association Espoir Technique.
+    </p>
+
+    <div class="social-links">
+
+      <!-- INSERER LE LIEN FACEBOOK -->
+      <a class="social-button facebook"
+         href="LIEN_FACEBOOK_A_AJOUTER"
+         target="_blank"
+         rel="noopener noreferrer">
+         Facebook
+      </a>
+
+      <!-- INSERER LE LIEN LINKEDIN -->
+      <a class="social-button linkedin"
+         href="LIEN_LINKEDIN_A_AJOUTER"
+         target="_blank"
+         rel="noopener noreferrer">
+         LinkedIn
+      </a>
+
+      <!-- INSERER LE LIEN WHATSAPP -->
+      <a class="social-button whatsapp"
+         href="LIEN_WHATSAPP_A_AJOUTER"
+         target="_blank"
+         rel="noopener noreferrer">
+         WhatsApp
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="card">
+    <h2>Contact et partenariat</h2>
+
+    <p>
+      Pour toute demande d'information, de partenariat,
+      de collaboration ou de soutien à nos initiatives,
+      contactez l'Association Espoir Technique.
+    </p>
+
+    <p>
+      Adresse électronique :
+      <a class="contact-link"
+         href="mailto:espoiraetc@gmail.com">
+         espoiraetc@gmail.com
+      </a>
+    </p>
+
+    <p>
+      Site officiel :
+      <a class="contact-link"
+         href="https://aetc-creat.github.io/AETC-APPLICATION/">
+         AETC Madagascar
+      </a>
+    </p>
+  </section>
+
 </main>
 
 <footer>
-  <strong>Association Espoir Technique</strong>
+  <strong>Association Espoir Technique – AETC</strong>
+
   <p>Formés par le travail, transformés par la foi</p>
-  <small>© 2026 – AETC</small>
+
+  <p>
+    Formation technique • Apprentissage • Développement des compétences
+  </p>
+
+  <small>© 2026 – Association Espoir Technique</small>
 </footer>
 
 </body>
 </html>
+
+
+
